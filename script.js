@@ -1,0 +1,1 @@
+console.log("Magnum Store Loaded");
